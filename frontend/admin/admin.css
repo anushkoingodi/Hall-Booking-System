@@ -1468,17 +1468,29 @@ body {
   transform: none;
   box-shadow: none;
 }
+
 /* Booking History Table & Badges */
 .hist-date-input {
-  background: var(--surface); border: 1px solid var(--border);
-  border-radius: var(--radius); padding: 0.6rem 0.875rem;
-  color: var(--text); font-family: inherit; font-size: 0.875rem;
-  outline: none; transition: 0.2s; min-height: var(--touch);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.6rem 0.875rem;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.875rem;
+  outline: none;
+  transition: 0.2s;
+  min-height: var(--touch);
   color-scheme: dark;
 }
-.hist-date-input:focus { border-color: var(--primary); }
 
-.history-table-card { display: block !important; }
+.hist-date-input:focus {
+  border-color: var(--primary);
+}
+
+.history-table-card {
+  display: block !important;
+}
 
 .nav-badge.history-nav-badge {
   background: var(--surface2);
@@ -1486,32 +1498,61 @@ body {
   border: 1px solid var(--border);
 }
 
-.status-tab.tab-completed.active { border-color: #10B981; box-shadow: 0 0 0 1px #10B981; }
-.status-tab.tab-completed.active .tab-badge { background: #10B981; }
-.status-tab.tab-cancelled.active { border-color: #94A3B8; box-shadow: 0 0 0 1px #94A3B8; }
-.status-tab.tab-cancelled.active .tab-badge { background: #64748B; }
-.status-tab.tab-expired.active { border-color: #F59E0B; box-shadow: 0 0 0 1px #F59E0B; }
-.status-tab.tab-expired.active .tab-badge { background: #F59E0B; }
+.status-tab.tab-completed.active {
+  border-color: #10B981;
+  box-shadow: 0 0 0 1px #10B981;
+}
+
+.status-tab.tab-completed.active .tab-badge {
+  background: #10B981;
+}
+
+.status-tab.tab-cancelled.active {
+  border-color: #94A3B8;
+  box-shadow: 0 0 0 1px #94A3B8;
+}
+
+.status-tab.tab-cancelled.active .tab-badge {
+  background: #64748B;
+}
+
+.status-tab.tab-expired.active {
+  border-color: #F59E0B;
+  box-shadow: 0 0 0 1px #F59E0B;
+}
+
+.status-tab.tab-expired.active .tab-badge {
+  background: #F59E0B;
+}
 
 .bci-status-badge.Completed {
-  background: rgba(16, 185, 129, 0.15); color: #34D399;
+  background: rgba(16, 185, 129, 0.15);
+  color: #34D399;
   border: 1px solid rgba(16, 185, 129, 0.3);
 }
+
 .bci-status-badge.Cancelled {
-  background: rgba(148, 163, 184, 0.15); color: #CBD5E1;
+  background: rgba(148, 163, 184, 0.15);
+  color: #CBD5E1;
   border: 1px solid rgba(148, 163, 184, 0.3);
 }
+
 .bci-status-badge.Expired {
-  background: rgba(245, 158, 11, 0.15); color: #FBBF24;
+  background: rgba(245, 158, 11, 0.15);
+  color: #FBBF24;
   border: 1px solid rgba(245, 158, 11, 0.3);
 }
 
 .bci-id-chip {
-  font-size: 0.72rem; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-  color: var(--text-muted); background: var(--surface2);
-  padding: 0.15rem 0.5rem; border-radius: 6px;
-  border: 1px solid rgba(255,255,255,0.06);
-  display: inline-block; width: fit-content;
+  font-size: 0.72rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  color: var(--text-muted);
+  background: var(--surface2);
+  padding: 0.15rem 0.5rem;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  display: inline-block;
+  width: fit-content;
 }
 
 
